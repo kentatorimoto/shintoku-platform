@@ -182,6 +182,28 @@
       "attempts": 1,
       "dateNote": "date=2026-09-18 / sortDate=2026-09-01",
       "prUrl": "https://github.com/kentatorimoto/shintoku-platform/pull/32"
+    },
+    "yOArA-qt5Kk": {
+      "issue": 54,
+      "title": "[新着動画] 令和８年１２月２日　定例第４回　初日",
+      "url": "https://www.youtube.com/watch?v=yOArA-qt5Kk",
+      "status": "failed",
+      "sessionId": "r8-2026-12-regular-4",
+      "partFile": "day1",
+      "label": "初日（12/2）",
+      "partType": "honkaigi",
+      "date": "2026-12-02",
+      "trace": [
+        "正規化: 「令和8年12月2日 定例第4回 初日」",
+        "日付: タイトルの「令和8年12月2日」→ 2026-12-02（公開日は使わない）",
+        "表1「定例第{N}回」→ r8-2026-12-regular-4",
+        "表2「初日」→ day1（既存 0 パートの次）/ type=honkaigi / label「初日（12/2）」",
+        "新規セッション: tags=[定例会] / officialTitle「令和8年第4回新得町議会定例会」"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastTried": "2026-12-02",
+      "attempts": 1,
+      "note": "実行環境から動画を視聴できません（playabilityStatus: LIVE_STREAM_OFFLINE）。"
     }
   }
 }
