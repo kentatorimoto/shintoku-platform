@@ -187,7 +187,7 @@
       "issue": 54,
       "title": "[新着動画] 令和８年１２月２日　定例第４回　初日",
       "url": "https://www.youtube.com/watch?v=yOArA-qt5Kk",
-      "status": "failed",
+      "status": "done",
       "sessionId": "r8-2026-12-regular-4",
       "partFile": "day1",
       "label": "初日（12/2）",
@@ -201,9 +201,9 @@
         "新規セッション: tags=[定例会] / officialTitle「令和8年第4回新得町議会定例会」"
       ],
       "firstSeen": "2026-12-02",
-      "lastTried": "2026-12-02",
-      "attempts": 1,
-      "note": "実行環境から動画を視聴できません（playabilityStatus: LIVE_STREAM_OFFLINE）。"
+      "lastTried": "2026-12-04",
+      "attempts": 2,
+      "note": "この動画は既に session.yaml にあります（取り込み済み）"
     }
   }
 }
