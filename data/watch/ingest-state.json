@@ -128,6 +128,28 @@
       "attempts": 1,
       "prUrl": "https://github.com/kentatorimoto/shintoku-platform/pull/31"
     },
+    "bWzyfWQ-5pk": {
+      "issue": 56,
+      "title": "[新着動画] 令和８年１２月１５日　定例第４回　一般質問",
+      "url": "https://www.youtube.com/watch?v=bWzyfWQ-5pk",
+      "status": "failed",
+      "sessionId": "r8-2026-12-regular-4",
+      "partFile": "day1",
+      "label": "一般質問（12/15）",
+      "partType": "qna",
+      "date": "2026-12-15",
+      "trace": [
+        "正規化: 「令和8年12月15日 定例第4回 一般質問」",
+        "日付: タイトルの「令和8年12月15日」→ 2026-12-15（公開日は使わない）",
+        "表1「定例第{N}回」→ r8-2026-12-regular-4",
+        "表2「一般質問（②③…）」→ day1（既存 0 パートの次）/ type=qna / label「一般質問（12/15）」",
+        "新規セッション: tags=[定例会] / officialTitle「令和8年第4回新得町議会定例会」"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastTried": "2026-12-14",
+      "attempts": 1,
+      "note": "実行環境から動画を視聴できません（playabilityStatus: LIVE_STREAM_OFFLINE）。"
+    },
     "fzEjguY0KsM": {
       "issue": 27,
       "title": "[新着動画] 令和８年７月６日　臨時第３回",
