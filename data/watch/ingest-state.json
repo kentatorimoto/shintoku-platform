@@ -132,7 +132,7 @@
       "issue": 56,
       "title": "[新着動画] 令和８年１２月１５日　定例第４回　一般質問",
       "url": "https://www.youtube.com/watch?v=bWzyfWQ-5pk",
-      "status": "failed",
+      "status": "pending",
       "sessionId": "r8-2026-12-regular-4",
       "partFile": "day1",
       "label": "一般質問（12/15）",
@@ -146,9 +146,9 @@
         "新規セッション: tags=[定例会] / officialTitle「令和8年第4回新得町議会定例会」"
       ],
       "firstSeen": "2026-12-14",
-      "lastTried": "2026-12-14",
-      "attempts": 1,
-      "note": "実行環境から動画を視聴できません（playabilityStatus: LIVE_STREAM_OFFLINE）。"
+      "lastTried": "2026-12-16",
+      "attempts": 2,
+      "note": "字幕が未生成（待機 2 日 / 上限 5 日）"
     },
     "fzEjguY0KsM": {
       "issue": 27,
