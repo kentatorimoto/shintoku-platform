@@ -64,6 +64,29 @@
       "attempts": 2,
       "note": "この動画は既に session.yaml にあります（取り込み済み）"
     },
+    "a5rO8iXRkdI": {
+      "issue": 57,
+      "title": "[新着動画] 令和８年１２月１８日　定例第４回　最終日",
+      "url": "https://www.youtube.com/watch?v=a5rO8iXRkdI",
+      "status": "pending",
+      "sessionId": "r8-2026-12-regular-4",
+      "partFile": "day1",
+      "label": "最終日（12/18）",
+      "partType": "honkaigi",
+      "date": "2026-12-18",
+      "trace": [
+        "正規化: 「令和8年12月18日 定例第4回 最終日」",
+        "日付: タイトルの「令和8年12月18日」→ 2026-12-18（公開日は使わない）",
+        "表1「定例第{N}回」→ r8-2026-12-regular-4",
+        "表2「最終日」→ day1（既存 0 パートの次）/ type=honkaigi / label「最終日（12/18）」",
+        "新規セッション: tags=[定例会] / officialTitle「令和8年第4回新得町議会定例会」",
+        "「最終日」ラベルのため date を 2026-12-18 に更新し、sortDate に会期初日を入れる（スキーマ §2.1）"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastTried": "2026-12-18",
+      "attempts": 1,
+      "note": "字幕が未生成（待機 0 日 / 上限 5 日）"
+    },
     "aBHABXJ8-tA": {
       "issue": 15,
       "title": "[新着動画] 令和８年９月１4日　決算特別委員会　午前",
