@@ -68,7 +68,7 @@
       "issue": 57,
       "title": "[新着動画] 令和８年１２月１８日　定例第４回　最終日",
       "url": "https://www.youtube.com/watch?v=a5rO8iXRkdI",
-      "status": "pending",
+      "status": "done",
       "sessionId": "r8-2026-12-regular-4",
       "partFile": "day1",
       "label": "最終日（12/18）",
@@ -83,9 +83,9 @@
         "「最終日」ラベルのため date を 2026-12-18 に更新し、sortDate に会期初日を入れる（スキーマ §2.1）"
       ],
       "firstSeen": "2026-12-18",
-      "lastTried": "2026-12-18",
-      "attempts": 1,
-      "note": "字幕が未生成（待機 0 日 / 上限 5 日）"
+      "lastTried": "2026-12-20",
+      "attempts": 2,
+      "note": "この動画は既に session.yaml にあります（取り込み済み）"
     },
     "aBHABXJ8-tA": {
       "issue": 15,
